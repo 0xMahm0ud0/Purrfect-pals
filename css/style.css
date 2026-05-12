@@ -39,31 +39,8 @@ a:hover         { color: var(--rose); }
 .nav-link     { color: var(--ink) !important; font-weight: 500; transition: color .2s; }
 .nav-link:hover, .nav-link.active { color: var(--rose-deep) !important; }
 
-/* -------- 4. Buttons (THE KEY FIX) ------------------------------------ */
-/* The previous .btn-pink only set color:white on :hover so the label was
-   invisible at rest. Bootstrap 5 also drives every button colour via the
-   CSS variables --bs-btn-bg / --bs-btn-color, so we override BOTH the
-   variables (the "official" Bootstrap way) AND the resolved properties
-   with !important. Selectors are doubled (.btn.btn-pink, a.btn-pink, …)
-   to win on specificity against any cached or stale Bootstrap rule. */
-.btn-pink,
-.btn.btn-pink,
-button.btn-pink,
-a.btn-pink,
-a.btn.btn-pink {
-    /* Override Bootstrap's own button variables */
-    --bs-btn-color:              #ffffff;
-    --bs-btn-bg:                 var(--rose);
-    --bs-btn-border-color:       transparent;
-    --bs-btn-hover-color:        #ffffff;
-    --bs-btn-hover-bg:           var(--rose-deep);
-    --bs-btn-hover-border-color: transparent;
-    --bs-btn-focus-shadow-rgb:   232, 165, 165;
-    --bs-btn-active-color:       #ffffff;
-    --bs-btn-active-bg:          var(--rose-deep);
-    --bs-btn-active-border-color: transparent;
-
-    /* And then enforce the look ourselves */
+/* -------- 4. Buttons -------------------------------------------------- */
+.btn-pink {
     background-color: var(--rose) !important;
     background-image: linear-gradient(135deg, var(--rose) 0%, var(--lavender) 100%) !important;
     color: #ffffff !important;
@@ -76,34 +53,12 @@ a.btn.btn-pink {
     transition: transform .25s ease, box-shadow .25s ease, opacity .25s ease;
     display: inline-block;
 }
-.btn-pink:hover,
-.btn.btn-pink:hover,
-a.btn-pink:hover,
-a.btn.btn-pink:hover {
+.btn-pink:hover {
     color: #ffffff !important;
     background-image: linear-gradient(135deg, var(--rose-deep) 0%, var(--lavender) 100%) !important;
     opacity: .95;
     transform: translateY(-2px);
     box-shadow: var(--shadow-md);
-}
-.btn-pink:focus,
-.btn-pink:active,
-.btn.btn-pink:focus,
-.btn.btn-pink:active {
-    color: #ffffff !important;
-    box-shadow: 0 0 0 .2rem rgba(232, 165, 165, .35) !important;
-}
-.btn-outline-pink {
-    border: 2px solid var(--rose) !important;
-    color: var(--rose-deep) !important;
-    background: transparent !important;
-    border-radius: 25px !important;
-    padding: .45rem 1.2rem !important;
-    font-weight: 500;
-}
-.btn-outline-pink:hover {
-    background: var(--rose) !important;
-    color: #fff !important;
 }
 
 /* -------- 5. Hero ----------------------------------------------------- */
@@ -179,20 +134,14 @@ a.btn.btn-pink:hover {
     box-shadow: var(--shadow-sm);
 }
 .alert-success { background: #DDEFE3; color: #2F6B43; }
-.alert-danger,
-.alert-error   { background: #F7DADA; color: #8A3A3A; }
+.alert-danger  { background: #F7DADA; color: #8A3A3A; }
 
-/* -------- 9. Status badges (dashboard) -------------------------------- */
-.badge.bg-warning { background: #F0C97B !important; color: #6B4A12 !important; }
-.badge.bg-success { background: #9DC9AD !important; color: #1F4D2E !important; }
-.badge.bg-danger  { background: #E5A0A0 !important; color: #6B2727 !important; }
-
-/* -------- 10. Footer -------------------------------------------------- */
+/* -------- 9. Footer --------------------------------------------------- */
 footer            { background: #fff; }
 footer a          { color: var(--muted) !important; transition: color .2s; }
 footer a:hover    { color: var(--rose-deep) !important; }
 
-/* -------- 11. Animations --------------------------------------------- */
+/* -------- 10. Animations --------------------------------------------- */
 @keyframes fadeSlide {
     from { opacity: 0; transform: translateY(-6px); }
     to   { opacity: 1; transform: translateY(0); }

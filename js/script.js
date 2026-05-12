@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var petBox   = document.getElementById('pet_details_field');
     if (otherYes && otherNo && petBox) {
         otherYes.addEventListener('change', function () { petBox.classList.add('active');    });
-        otherNo.addEventListener('change', function () { petBox.classList.remove('active'); });
+        otherNo .addEventListener('change', function () { petBox.classList.remove('active'); });
     }
 
     // -- Have children? Yes -> show "children ages" --
@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var kidsBox = document.getElementById('children_ages_field');
     if (kidsYes && kidsNo && kidsBox) {
         kidsYes.addEventListener('change', function () { kidsBox.classList.add('active');    });
-        kidsNo.addEventListener('change', function () { kidsBox.classList.remove('active'); });
+        kidsNo .addEventListener('change', function () { kidsBox.classList.remove('active'); });
     }
 
     // -- Own or rent? Rent -> show "landlord info" --
@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var landBox   = document.getElementById('landlord_info_field');
     if (ownRadio && rentRadio && landBox) {
         rentRadio.addEventListener('change', function () { landBox.classList.add('active');    });
-        ownRadio.addEventListener('change', function () { landBox.classList.remove('active'); });
+        ownRadio .addEventListener('change', function () { landBox.classList.remove('active'); });
     }
 
 
